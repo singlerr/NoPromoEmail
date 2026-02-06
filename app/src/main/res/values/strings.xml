@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">선택적 약관 자동 해제</string>
+    <string name="accessibility_service_description">앱 가입 시 선택적 마케팅/광고 수신 동의를 자동으로 해제합니다. 필수 약관은 건드리지 않습니다.</string>
+
+    <!-- Main Screen -->
+    <string name="service_status_title">서비스 상태</string>
+    <string name="service_enabled">활성화됨</string>
+    <string name="service_disabled">비활성화</string>
+    <string name="enable_service_button">접근성 서비스 켜기</string>
+    <string name="how_to_use_title">사용 방법</string>
+    <string name="how_to_use_description">
+        1. 아래 버튼을 눌러 접근성 설정으로 이동하세요\n
+        2. \"선택적 약관 자동 해제\" 서비스를 켜주세요\n
+        3. 앱 가입 화면에서 자동으로 선택적 약관이 해제됩니다
+    </string>
+    <string name="privacy_title">개인정보 처리방침</string>
+    <string name="privacy_description">
+        • 이 앱은 인터넷 권한이 없습니다\n
+        • 개인정보를 수집하거나 전송하지 않습니다\n
+        • AccessibilityService는 오직 화면의 체크박스를 제어하기만 합니다
+    </string>
+    <string name="important_notice_title">중요 공지</string>
+    <string name="important_notice_description">
+        • 필수 약관(이용약관, 개인정보처리방침 등)은 해제하지 않습니다\n
+        • 선택적 마케팅/광고 수신 동의만 자동 해제합니다\n
+        • 서비스를 끄면 동작하지 않습니다
+    </string>
+    <string name="open_settings">설정 열기</string>
+    <string name="service_running">서비스 실행 중</string>
+    <string name="service_stopped">서비스가 꺼져 있습니다</string>
+</resources>
